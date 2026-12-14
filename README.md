@@ -6,7 +6,7 @@ An extensive, self-paced web course covering the skills and knowledge required t
 
 It's a static site with no build step and no dependencies.
 
-- **Easiest:** double-click `index.html` (works from the file system in modern browsers).
+- **Easiest:** double-click `index.html` (works from the file system in modern browsers). Note: some browsers isolate storage for `file://` pages, so saved progress, notes, bookmarks, and exam drafts may not survive a reload. Serve over HTTP if you want persistence.
 - **Local server (recommended):**
 
   ```powershell
@@ -22,14 +22,15 @@ It's a static site with no build step and no dependencies.
 
 | Area | Details |
 | --- | --- |
-| Curriculum | 23 modules, 89 lessons with objectives, tables, checklists and callouts |
-| Quizzes | A knowledge check after every lesson (267 questions), graded instantly with explanations |
-| Final assessment | A random 30-question practice exam drawn from the full question bank |
-| Progress | Lesson completion, quiz scores and best exam result saved in `localStorage` |
+| Curriculum | 35 modules, 140 lessons, each module with a full overview (description, coverage, skills, wider context, good-to-know notes); lessons include objectives, tables, checklists and callouts |
+| Quizzes | A knowledge check after every lesson (420 questions), graded instantly with explanations |
+| Final assessment | A random 30-question practice exam drawn from the full question bank, with resumable drafts and non-repeating consecutive attempts |
+| Study & Review | Spaced-repetition flashcards generated from every quiz question, with a due queue, SM-2-style scheduling, and a no-pressure practice mode |
+| Progress | Lesson completion, quiz scores, per-lesson notes, saved lessons, review schedule and best exam result saved in `localStorage`, with JSON export/import backup |
 | Licensing by State | All 50 states + D.C. with regulator, licensing model, official links, search and status filters |
-| Forms & Templates | 16 field-ready documents (intake, engagement letter, surveillance log, report, chain of custody, and more) with copy/download |
-| Glossary | 130+ investigator, legal and technical terms, filterable |
-| Extras | Search, light/dark theme, print-friendly lessons, keyboard shortcut `/` for search |
+| Forms & Templates | 23 field-ready documents (intake, engagement letter, surveillance log, report, chain of custody, expert letter, post-conviction review, estate inventory, cold-case matrix, site security, and more) with copy/download |
+| Glossary | 154 investigator, legal and technical terms, filterable |
+| Extras | Full-text search across lesson content, saved lessons, read-aloud (browser speech), light/dark theme, print-friendly lessons, keyboard shortcut `/` for search, accessible navigation and focus management |
 
 ## Files
 
@@ -48,6 +49,12 @@ assets/
       course-6.js          # Vulnerable Persons, International Work, Courtroom Mastery
       course-7.js          # Behavioral Science, Case Labs II
       course-8.js          # Licensing Pathways
+      course-9.js          # Accident & Injury, Forensic Literacy, Field Practicum
+      course-10.js         # Insurance Claims, Tort Litigation Specialties
+      course-11.js         # Post-Conviction, Investigative Analysis
+      course-12.js         # Technical Security, Professional Sustainability
+      course-13.js         # Probate & Estate Investigations, Cold Case & Long-Term Missing
+      course-14.js         # Security & Risk Assessment
       licensing.js         # 50 states + D.C. licensing directory
       glossary.js
       resources.js

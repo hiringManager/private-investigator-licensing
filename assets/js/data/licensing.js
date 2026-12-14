@@ -239,7 +239,7 @@ window.PI_LICENSING = {
     {
       code: "NC", name: "North Carolina", status: "state", statusLabel: "State license",
       agency: "North Carolina Private Protective Services Board (Department of Public Safety)",
-      site: "https://www.ncdps.gov/about-dps/boards-commissions/private-protective-services-board",
+      site: "https://www.ncdps.gov/about-dps/boards-and-commissions/private-protective-services-board",
       summary: "North Carolina licenses private investigators and agencies through the Private Protective Services Board. Documented investigative experience or training, exam, fingerprints, and renewal apply. The board publishes detailed requirements.",
       confidence: "high"
     },
@@ -253,14 +253,14 @@ window.PI_LICENSING = {
     {
       code: "OH", name: "Ohio", status: "state", statusLabel: "State license",
       agency: "Ohio Department of Public Safety · Private Investigator Security Guard Services (PISGS)",
-      site: "https://dps.ohio.gov",
+      site: "https://www.pisgs.ohio.gov",
       summary: "Ohio licenses private investigators and agencies through PISGS at the Department of Public Safety. Application, training, exam, and renewal requirements apply; check PISGS for current details.",
       confidence: "directory"
     },
     {
       code: "OK", name: "Oklahoma", status: "state", statusLabel: "State license",
       agency: "Oklahoma Council on Law Enforcement Education and Training (CLEET)",
-      site: "https://www.ok.gov/cleet",
+      site: "https://oklahoma.gov/cleet/licensing/private-investigator.html",
       summary: "Oklahoma licenses private investigators through CLEET, including unarmed and armed classes. Training, background checks, and renewal apply; verify current requirements with CLEET.",
       confidence: "directory"
     },

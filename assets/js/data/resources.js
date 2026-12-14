@@ -652,5 +652,343 @@ Police / medical: 911  Nearest hospital: ________________________
 Incident protocol: leave area, document, notify coordinator.
 
 Briefed by: ____________________  Time: __________`
+  },
+  {
+    id: "insurance-claim-checklist",
+    title: "Insurance Claim Investigation Checklist",
+    description: "A structured first pass for auto, property, liability, and disability assignments.",
+    body: `INSURANCE CLAIM INVESTIGATION CHECKLIST
+
+Carrier: ____________________  Claim no.: ____________________
+Claimant: ____________________  Policy type: ____________________
+Assigned by: ____________________  Date: __________  Budget: ________
+
+1. ASSIGNMENT
+[ ] Specific question from the adjuster
+[ ] Coverage / policy limits (if provided)
+[ ] Alleged incident date, location, mechanism
+[ ] Litigation status / represented party?
+[ ] Suspension or deadline dates
+
+2. FILE REVIEW
+[ ] Policy and application
+[ ] Claim history and prior losses
+[ ] Incident report / police report
+[ ] Medical records and restrictions (lawful copies)
+[ ] Prior claims, litigation, bankruptcy, liens
+[ ] Financial motive indicators if relevant
+
+3. RECORDS (document source and date)
+[ ] Court records  [ ] Property records  [ ] Business entities
+[ ] Licenses / professional boards  [ ] DMV only if permissible
+[ ] Social media / public web (archived)
+[ ] Databases (permissible purpose logged)
+
+4. FIELD WORK
+[ ] Scene documentation from lawful positions
+[ ] Witnesses located and interviewed
+[ ] Surveillance (dates, hours, exhibits, context)
+[ ] Claimant statement (consent, recording rules)
+[ ] Activity check / neighborhood inquiries (truthful, no pressure)
+
+5. ANALYSIS
+[ ] Damage vs. described mechanism
+[ ] Medical restrictions vs. observed activity
+[ ] Financial motive timeline
+[ ] Alternative explanations
+[ ] What the evidence does NOT establish
+
+6. REPORT
+[ ] Sourced chronology  [ ] Exhibits indexed  [ ] Negative findings
+[ ] Limitations stated  [ ] No medical or legal conclusions
+[ ] Delivered to: ____________________  Date: __________
+
+Investigator: ____________________  License no.: ______________`
+  },
+  {
+    id: "expert-engagement-letter",
+    title: "Expert Engagement Letter",
+    description: "Scope, independence, materials, fees, and expectations for a forensic or reconstruction expert.",
+    body: `EXPERT ENGAGEMENT LETTER
+
+Date: ________________
+To: ____________________ (Expert / Firm)
+Re: [Matter name / case no.]
+
+1. ENGAGEMENT
+You are retained by [Agency/Firm] on behalf of [Client/Counsel] to provide
+[reconstruction / medical / digital / accounting / other] analysis. You are
+not being asked to advocate for any party.
+
+2. QUESTIONS
+Primary: _____________________________________________________________
+Secondary: ___________________________________________________________
+
+3. MATERIALS
+We will provide an indexed set of materials on [date/format]:
+[ ] Reports and records  [ ] Photographs  [ ] Video  [ ] Data files
+[ ] Transcripts  [ ] Other: ___________________________________________
+We will log transfers and maintain chain of custody.
+
+4. METHODOLOGY & DELIVERABLE
+Written report by [date] including: materials reviewed, methodology,
+findings, opinions with bases, limitations, and exhibits. Please identify
+anything that could change your opinion or that you still need.
+
+5. INDEPENDENCE
+You are expected to reach your own conclusions, including conclusions
+unfavorable to the retaining side. Please tell us if you find anything
+that conflicts with the client's theory.
+
+6. FEES
+Rate: $______/hour  Retainer: $______  Estimate: $______
+Deposition/trial: $______/hour  Expenses: at cost with approval.
+Please notify us before exceeding the estimate.
+
+7. CONFIDENTIALITY
+The file is confidential and may be privileged. Do not discuss it with
+others or use it outside this engagement without written permission.
+
+8. CONFLICTS
+Please confirm no conflict with the parties, counsel, or insurers.
+
+Accepted by expert: ____________________  Date: __________
+Accepted by agency: ____________________  Date: __________`
+  },
+  {
+    id: "post-conviction-review",
+    title: "Post-Conviction Case Review Checklist",
+    description: "A triage framework for innocence and post-conviction investigations.",
+    body: `POST-CONVICTION CASE REVIEW CHECKLIST
+
+Client: ____________________  Counsel / Organization: ______________
+Conviction date: __________  Charge(s): ____________________________
+Jurisdiction: ____________________  Deadline / posture: ____________
+Reviewer: ____________________  Date: __________
+
+1. FILE INVENTORY
+[ ] Trial transcripts and pre-trial hearings
+[ ] Discovery / police reports / lab files
+[ ] Appellate and post-conviction opinions
+[ ] Prior counsel files (if available)
+[ ] Medical / mental health / jail records
+[ ] News and community archives
+[ ] Indexed and OCR searchable: Y / N
+
+2. TRIAGE QUESTIONS
+[ ] Theory of guilt and key evidence
+[ ] Undisclosed evidence (Brady / Giglio)
+[ ] Untested forensic evidence
+[ ] Eyewitness procedure issues
+[ ] False or coerced statement issues
+[ ] Witness deals or biases
+[ ] Ineffective assistance indicators (for counsel)
+[ ] Alibi / alternate suspect leads
+[ ] Procedural bars (for counsel)
+
+3. EVIDENCE PRESERVATION
+[ ] Police property records searched
+[ ] Lab records / retention status
+[ ] Court exhibits
+[ ] Biological evidence possible: Y / N
+[ ] Preservation letter or motion needed: Y / N
+
+4. PEOPLE
+[ ] Client interview (with counsel direction)
+[ ] Trial counsel (privilege issues)
+[ ] Trial witnesses re-approach
+[ ] Prosecutor / police contacts through counsel
+[ ] Experts identified: DNA / ballistics / medical / digital
+
+5. ORGANIZATION
+[ ] Master timeline  [ ] Witness index  [ ] Exhibit index
+[ ] Issue matrix  [ ] Open leads with priorities
+[ ] Client communication log
+
+6. REALITY CHECK
+[ ] Counsel informed of all findings, favorable or not
+[ ] Client expectations discussed honestly
+[ ] Next steps and owners assigned
+
+Notes: _______________________________________________________________`
+  },
+  {
+    id: "tscm-device-safety",
+    title: "TSCM & Device Safety Checklist",
+    description: "A safety-first response for suspected surveillance, stalkerware, or compromised devices.",
+    body: `TSCM & DEVICE SAFETY CHECKLIST
+
+Client / matter: ____________________  Date: __________
+Concern: [ ] hidden camera  [ ] audio bug  [ ] GPS tracker
+[ ] stalkerware  [ ] account compromise  [ ] unknown
+
+1. SAFETY FIRST
+[ ] Is there an immediate danger / domestic violence risk?
+[ ] Victim advocate or safety plan involved: Y / N
+[ ] Avoid actions that could trigger retaliation
+
+2. PRESERVE (before changing anything, if safe)
+[ ] Photograph devices, apps, settings, alerts
+[ ] Note serial numbers, locations, dates
+[ ] Do not smash, delete, or confront
+[ ] Chain of custody if evidence may be used
+
+3. ACCOUNTS
+[ ] New unique passwords for email, phone, bank, social
+[ ] MFA enabled (authenticator / hardware key preferred)
+[ ] Active sessions reviewed and unknown devices revoked
+[ ] Recovery email/phone checked
+[ ] Forwarding rules and voicemail checked
+[ ] Carrier account permissions reviewed
+
+4. DEVICES
+[ ] Updates installed
+[ ] Unknown apps / device administrators / accessibility permissions reviewed
+[ ] Professional check recommended: Y / N
+[ ] Factory reset only after evidence/safety plan
+[ ] Consider a new device on a new account if severe compromise
+
+5. SPACE
+[ ] Obvious devices (cameras, doorbells, smart speakers) inventoried
+[ ] Wi-Fi devices reviewed
+[ ] Certified TSCM specialist recommended for high-risk matters
+[ ] Landlord / family / employer access considered
+
+6. REPORTING
+[ ] Police report: Y / N  Agency: ______________  Case no.: ________
+[ ] Counsel notified: Y / N
+[ ] Protective order / custody documentation: Y / N
+[ ] Findings documented without attribution unless proven
+
+Notes: _______________________________________________________________`
+  },
+  {
+    id: "estate-asset-inventory",
+    title: "Estate Asset Inventory",
+    description: "A working inventory that compares what is known, what is documented, and what still needs verification.",
+    body: `ESTATE ASSET INVENTORY
+
+Estate: ____________________  Case no.: ____________________
+Decedent: ____________________  Date of death: __________
+Prepared by: ____________________  Date: __________
+
+ASSET | CLAIMED BY FIDUCIARY | INDEPENDENT SOURCE | VERIFIED VALUE | STATUS | NOTES
+______|____________________|___________________|________________|________|______
+______|____________________|___________________|________________|________|______
+______|____________________|___________________|________________|________|______
+
+NON-PROBATE ASSETS (beneficiary / joint / trust / TOD)
+Asset | Holder | Recipient | Source | Verified?
+______|________|___________|________|__________
+______|________|___________|________|__________
+
+LIABILITIES / CLAIMS
+Creditor | Amount | Basis | Filed in court? | Status
+_________|________|_______|_________________|_______
+_________|________|_______|_________________|_______
+
+UNCLAIMED PROPERTY SEARCH
+State(s) searched: ____________________  Result: ____________
+
+OPEN QUESTIONS
+1. ____________________________________________________________________
+2. ____________________________________________________________________
+
+Sources are attached and indexed as exhibits: Y / N`
+  },
+  {
+    id: "cold-case-matrix",
+    title: "Cold Case Review Matrix",
+    description: "One-page triage: what exists, what is missing, and what could change the answer.",
+    body: `COLD CASE REVIEW MATRIX
+
+Case: ____________________  Victim: ____________________
+Date of offense: __________  Agency / case no.: ____________________
+Reviewer: ____________________  Date: __________
+
+1. ORIGINAL INVESTIGATION
+Lead detective(s): ____________________  File location: ______________
+Suspects then: ________________________________________________________
+Theories then: __________________________________________________________
+Why it stalled: _________________________________________________________
+
+2. EVIDENCE STATUS
+Item | Location | Condition | Tested? | Modern opportunity
+_____|__________|___________|_________|____________________
+_____|__________|___________|_________|____________________
+
+3. WITNESSES
+Name | Contact | Alive? | Willing? | Prior statement location
+_____|_________|________|__________|__________________________
+_____|_________|________|__________|__________________________
+
+4. FORENSIC OPPORTUNITIES
+[ ] DNA available   [ ] Prints   [ ] Ballistics / NIBIN
+[ ] Digital records [ ] Documents [ ] IGG possible (counsel-directed)
+Notes: ________________________________________________________________
+
+5. RECORDS NOT YET EXPLORED
+[ ] Medical  [ ] Financial  [ ] Court  [ ] Property
+[ ] Phone / digital  [ ] Media archive  [ ] Other: ______________
+
+6. VIABILITY SCORE (1 low – 5 high)
+Evidence: ___  Witnesses: ___  Forensic: ___  Agency cooperation: ___
+Family support: ___  Overall: ___
+
+7. NEXT ACTIONS
+Action | Owner | Deadline | Legal review needed?
+_______|_______|__________|______________________
+_______|_______|__________|______________________
+
+Limitations: ___________________________________________________________`
+  },
+  {
+    id: "site-security-assessment",
+    title: "Site Security Assessment",
+    description: "A structured walk-through form with risk scoring and prioritized recommendations.",
+    body: `SITE SECURITY ASSESSMENT
+
+Client: ____________________  Site: ____________________
+Date/time: __________  Assessor(s): ____________________
+Authorization obtained: Y / N  By: ____________________
+Scope / areas excluded: ______________________________________________
+
+1. CONTEXT
+Business type / occupancy: ___________________________________________
+People on site: __________  Hours: ____________________________
+Prior incidents: ____________________________________________________
+Police calls / crime context: _______________________________________
+
+2. PHYSICAL FINDINGS
+Area | Observation | Risk (L/M/H) | Photo #
+_____|_____________|______________|__________
+_____|_____________|______________|__________
+_____|_____________|______________|__________
+
+Checklist: perimeter ___  lighting ___  access control ___
+cameras ___  alarms ___  parking ___  reception ___
+cash handling ___  server/records room ___  exits ___
+emergency equipment ___  landscaping/sightlines ___
+
+3. PEOPLE & PROCEDURES
+[ ] Visitor management  [ ] Key control  [ ] Employee training
+[ ] Reporting culture  [ ] Lone worker policy  [ ] Termination procedure
+Notes: ________________________________________________________________
+
+4. RISK SUMMARY
+Scenario | Likelihood (1-5) | Impact (1-5) | Score | Priority
+_________|_________________|_____________|_______|__________
+_________|_________________|_____________|_______|__________
+
+5. RECOMMENDATIONS
+Priority | Recommendation | Type (policy/physical/training) | Est. cost
+_________|________________|______________________________|__________
+_________|________________|______________________________|__________
+
+Quick wins: ___________________________________________________________
+Capital projects: _____________________________________________________
+Items requiring counsel/engineer/protective specialist: _______________
+
+Limitations: this is a professional survey, not a penetration test or guarantee of safety.`
   }
 ];
